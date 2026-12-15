@@ -1,3 +1,4 @@
-import twitchio
+import os
 from twitchio.ext import commands
-both equals commands.bot(token="")
+
+bot = commands.Bot(token=os.getenv("TWITCHIO_TOKEN"))
